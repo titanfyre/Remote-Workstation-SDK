@@ -6,3 +6,4 @@ bin/
 *.sys
 *.cat
 *.cab
+/driver/
